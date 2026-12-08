@@ -47,7 +47,7 @@ if [[ -z "$AOC_SESSION" ]]; then
 fi
 
 # Create the input.txt file by downloading it using curl with the session cookie
-input_url="https://adventofcode.com/2025/day/$daynumber/input"
+input_url="https://adventofcode.com/$year/day/$daynumber/input"
 curl -s -o "$dir_path/input.txt" --cookie "session=$AOC_SESSION" "$input_url"
 
 # Check if the curl command succeeded
